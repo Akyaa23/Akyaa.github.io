@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise Page 🎊</title>
+<style>
+body {
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #c1f0f6, #f6e1ff);
+    text-align: center;
+}
+
+h1 {
+    font-size: 4rem;
+    color: #fff;
+    text-shadow: 0 0 15px #fff;
+    margin-bottom: 20px;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 25px #0ff, 0 0 50px #ff69b4; }
+}
+
+p {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+/* Cake Video */
+.cake-video-container video {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff69b4;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+</style>
+</head>
+<body>
+
+<h1>🎊 Surprise! 🎊</h1>
+<p>Enjoy your special day with fireworks, cake, and confetti!</p>
+
+<div class="cake-video-container">
+    <video autoplay loop muted>
+        <source src="cake.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+<a href="mama.html">
+    <button>Back to Birthday 🎉</button>
+</a>
+
+</body>
+</html>
